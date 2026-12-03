@@ -24,7 +24,7 @@ public class Boleto {
     }
 
     // Protege contra valores nulos antes de evaluar el texto y reduce la complejidad del metodo
-    public boolean esAsientoValido() {
+    public boolean esBoletoValido() {
         return precio > 0 && asientoReservado != null && !asientoReservado.isEmpty();
     }
 }
