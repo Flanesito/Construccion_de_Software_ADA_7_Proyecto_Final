@@ -1,18 +1,17 @@
-## Getting Started
+# Sistema de Cine Premier
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Aplicación de escritorio en Java Swing con persistencia en MySQL, estructurada en capas (`config`, `model`, `dao`, `service`, `gui`, `test`).
 
-## Folder Structure
+## Requisitos previos
+- **Java JDK** (17 o superior recomendado).
+- **MySQL** (ej. XAMPP con servicio MySQL activo).
+- **Dependencias en `lib/`:** Conector JDBC para MySQL y JUnit 5.
 
-The workspace contains two folders by default, where:
+## Configuración de la base de datos
+1. Inicia el servicio de **MySQL**.
+2. Abre la carpeta `sql/`, copia el contenido del script y ejecútalo en tu gestor de MySQL (como phpMyAdmin) para crear la base de datos y las tablas.
+3. Si tu servidor usa una contraseña o puerto distinto a `3306`, actualiza las credenciales en `src/config/ConexionDB.java`.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Ejecución
+- **Programa principal:** Abrir y ejecutar `src/gui/MenuPrincipal.java`.
+- **Pruebas unitarias:** Ejecutar los tests en `src/test/` mediante JUnit 5 (panel de Testing en VS Code).
