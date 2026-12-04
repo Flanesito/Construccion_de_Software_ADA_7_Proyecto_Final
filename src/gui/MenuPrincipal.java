@@ -51,7 +51,7 @@ public class MenuPrincipal extends JFrame {
         panel.setBackground(EstilosUI.AZUL_FONDO);
         panel.setBorder(BorderFactory.createEmptyBorder(50, 120, 60, 120));
 
-        JLabel titulo = new JLabel("CINEMAX", SwingConstants.CENTER);
+        JLabel titulo = new JLabel("CINE PREMIER", SwingConstants.CENTER);
         titulo.setFont(EstilosUI.FUENTE_TITULO);
         titulo.setForeground(EstilosUI.DORADO_SUTIL);
         panel.add(titulo, BorderLayout.NORTH);
